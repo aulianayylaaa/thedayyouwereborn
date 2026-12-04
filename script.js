@@ -1,17 +1,19 @@
 
+
 // =====================================
 // PENGATURAN MUSIK
 // =====================================
 
 const musicTracks = {
     sempurna: {
-        src: "music/sempurna.mp3"
+        src: "sempurna.mp3"
     },
 
     aduRayu: {
-        src: "music/adu-rayu.mp3"
+        src: "adu-rayu.mp3"
     }
 };
+
 
 const slideMusic = {
     opening: "sempurna",
