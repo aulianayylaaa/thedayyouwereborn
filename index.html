@@ -1,0 +1,478 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday, Satrio!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOMBOL MUSIK MELAYANG -->
+<button
+    id="music-toggle"
+    class="music-toggle"
+    type="button"
+    onclick="toggleMusic()"
+    aria-label="Putar atau jeda musik"
+    title="Play / Pause Music"
+>
+    🎵
+</button>
+
+<div class="container">
+
+    <!-- SLIDE 1: OPENING -->
+    <section id="opening" class="slide active">
+        <p class="subtitle">A LITTLE SURPRISE FOR YOU</p>
+        <h1>Happy Birthday</h1>
+        <p class="name">Satrio Wahyu Firdaus</p>
+        <button onclick="startSurprise()">Open Your Surprise</button>
+    </section>
+
+    <!-- SLIDE 2: ENVELOPE -->
+    <section id="message" class="slide">
+        <h2>A Little Letter For You 💌</h2>
+        <p>There's something waiting for you...</p>
+
+        <div class="envelope-area">
+            <div class="envelope" onclick="openLetter()">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body"><span>✉</span></div>
+            </div>
+            <p class="click-text">Click the envelope to open</p>
+        </div>
+    </section>
+
+    <!-- SLIDE 3: BIRTHDAY LETTER -->
+    <section id="letter" class="slide">
+        <div class="letter-paper">
+            <p class="letter-header">A LITTLE LETTER FOR YOU</p>
+            <h2>Haiii ioo</h2>
+
+            <p>
+                Happy Birthday yaa ioo!!
+
+                Semoga hari spesialmu dipenuhi kebahagiaan.
+                Semoga di umurmu yang sekarang kamu bisa
+                lebih dewasa, semoga apa yang kamu
+                impikan bisa terwujud.
+            </p>
+
+            <p>
+                Semoga selalu sehat, sukses dalam setiap
+                langkah, dan semua hal yang sedang kamu
+                perjuangkan bisa tercapai.
+            </p>
+
+            <p>Enjoy your special day!</p>
+            <h3>Best Wishes ♡</h3>
+        </div>
+
+        <button onclick="goToSlide('longLetter')">Next Page →</button>
+    </section>
+
+    <!-- SLIDE 4: LONG BIRTHDAY LETTER -->
+    <section id="longLetter" class="slide">
+        <div class="letter-paper long-paper">
+            <p class="letter-header">A LETTER FROM ME</p>
+            <h2>For u ioo...</h2>
+
+            <p>
+                Haii iooo,
+
+                Selamat bertambah usia yaa !!
+            </p>
+
+            <p>
+                Hari ini, kusebut kembali namamu dalam
+                doa-doa paling sunyi yang aku langitkan.
+                Semoga di lembaran usia mu yang baru ini,
+                semesta senantiasa menjaga jiwa dan ragamu.
+
+                Semoga hal-hal yang pernah membuatmu runtuh,
+                berganti menjadi alasan bagimu untuk tumbuh
+                lebih kuat.
+            </p>
+
+            <p>
+                Semoga dunia mengamini setiap cita cita
+                yang kamu simpan rapat, melancarkan
+                langkahmu di dunia pendidikan, dan
+                membawamu pada pencapaian-pencapaian
+                indah yang layak kamu dapatkan.
+            </p>
+
+            <p>
+                Di luar sana pasti ada banyak orang yang
+                mendoakan kamu dengan tulus, mengaminkan
+                harapan-harapan supaya kamu selalu
+                dipertemukan dengan orang baik yang akan
+                selalu menjagamu sepanjang perjalanan.
+
+                Dan aku harap, doaku menjadi salah satu
+                doa yang didengar.
+            </p>
+
+            <p>
+                Kamu adalah nakhoda paling mahir atas
+                hidupmu sendiri, dan aku percaya ga ada
+                badai yang sanggup merubuhkan impianmu.
+
+                Sampai kapan pun, aku akan tetap menjadi
+                salah satu orang yang melihatmu dari
+                kejauhan dengan rasa bangga atas sejauh
+                mana langkah mu melangkah.
+            </p>
+
+            <p>
+                Di antara jutaan kemungkinan yang pernah
+                disusun semesta, aku bahagia dipertemukan
+                denganmu di tempat yang tak terduga.
+
+                Jadi, kalo misalnya semua ini memang
+                kebetulan, biarkan aku mensyukurinya
+                tanpa ingin mengubah apa pun karena
+                dari sekian banyak kemungkinan yang ada,
+                bertemu denganmu adalah hal paling manis
+                yang pernah terjadi dikehidupan aku.
+            </p>
+
+            <p>
+                Di antara riuhnya dunia, senyuman manis
+                dan tatapan teduhmu selalu berhasil
+                menjadi muara yang mendamaikan
+                perasaanku.
+
+                Terima kasih sudah pernah hadir sehangat
+                itu. Jaga baik-baik binar di matamu dan
+                jangan pernah biarkan kerasnya dunia
+                meredupkan senyumanmu itu, ya?
+
+                Sebab kamu selalu pantas untuk bahagia.
+            </p>
+
+            <p>
+                Terima kasih pernah singgah dan memberi
+                begitu banyak makna.
+
+                Terima kasih pernah menguatkan aku
+                disaat aku sedang rapuh.
+            </p>
+
+            <p>
+                Hall yang selalu aku inget sampe kapanpun:
+
+                <em>
+                    "Kamu ada disaat aku lagi sedih karna
+                    ditolak PTN, Kamu nguatin aku, kamu
+                    peluk aku, bahkan kamu nemenin aku.."
+                </em>
+
+                Terimakasih banyak ioo..
+            </p>
+
+            <p>
+                menjadi seseorang yang begitu berarti
+                dalam hidupku.
+
+                Terima kasih untuk tawa, duka, dan setiap
+                percakapan yang pernah memudarkan rasa
+                cape ku.
+
+                Dan maaf... jika di masa lalu, caraku
+                mencintaimu terlalu kaku, atau sikapku
+                yang tanpa sadar pernah menorehkan luka.
+
+                Aku harap, luka dariku tidak berlama-lama
+                hidup di dalam ingatanmu.
+            </p>
+
+            <p>
+                Sekarang, meski takdir menuntun kita di
+                jalan yang tak lagi sama, aku belajar
+                merelakan dengan penuh ketenangan.
+
+                Meski tak mudah, tapi melihatmu berjalan
+                menuju kebahagiaanmu adalah alasan
+                terbaikku untuk melepaskan.
+
+                Lanjutkan kelanamu dengan penuh riang
+                tanpa perlu menoleh lagi ke belakang.
+
+                Tenang saja, kehadiranku tak akan lagi
+                mengganggumu aku sudah cukup bahagia
+                hanya dengan mendoakan dari jauh.
+
+                Aku hanya berharap hidup memperlakukanmu
+                dengan sangat lembut dan hatimu menemukan
+                rumah yang bisa membuatmu merasa cukup
+                dan bahagia.
+            </p>
+
+            <p>
+                Sekali lagi, selamat ulang tahun.
+
+                Tetaplah menjadi pribadi bermata teduh
+                yang pernah kukenal.
+
+                Sehat selalu dan bertumbuhlah dengan indah.
+
+                Aku sangat-sangat beruntung pernah
+                mengenal dan mencintaimu dengan sepenuh hati.
+            </p>
+
+            <div class="small-note">
+                <h3>Catatan kecil:</h3>
+
+                <p>
+                    Putar lagu "Menari Nari" karya Raim Laode
+                    ya. Biarlah nadanya yang mewakili sisa
+                    rasa yang tak lagi sempat kuucap secara
+                    langsung.
+                </p>
+
+                <p>
+                    plss kalo chatan tu jgn tiba tiba ngilang
+                    gt aja.
+
+                    kalo udaa gamau chatan lagii, bilang
+                    pun gapapa.
+
+                    dari pada chat ku didiemin tiba-tiba...
+
+                    plss kalo itu jujurr ajaa yaa jangan
+                    boong tentang hall apapun.
+
+                    mau km ada cewee ngomong aja,
+                    mau km lagi sibuk blg ajaa.
+
+                    aku bisaa kokk ga ganggu kamuu.
+
+                    dari pada pas lagi chatan km tiba tiba
+                    ilang gitu ajaa...
+
+                    jujur bikin aku ovt wkwk maaf..
+                </p>
+
+                <p>
+                    salam hangat dari gadis imut penyuka
+                    matcha, untuk pria dengan senyuman manis
+                    dan mata teduh yang selalu membuat jatuh itu.
+                </p>
+            </div>
+        </div>
+
+        <button onclick="goToSlide('feelings')">Turn The Page →</button>
+    </section>
+
+    <!-- SLIDE 5: TRUE FEELINGS -->
+    <section id="feelings" class="slide">
+        <div class="letter-paper long-paper">
+            <p class="letter-header">THINGS I NEVER REALLY SAID</p>
+            <h2>sorryy...</h2>
+
+            <p>
+                kamu tau ga, boong kalo aku bilang aku
+                benci kamu, boong kalo aku bisa lupain
+                kamu, boong kalo aku bilang aku kuat
+                liat kamu sama yang lain..
+            </p>
+
+            <p>
+                Pas kemarin aku tau kamu sama yang lain
+                hati akuu ancurr bener² ancurr walaupun
+                aku juga disaat itu pernah sama orang lain.
+
+                Tapi walaupun aku sama orang lain kita
+                gaada ikatan pacaran, komitmen sama
+                pacaran beda jauh..
+
+                Tapi but isokeyyyy gapapa.
+
+                Aku ikhlas atas semua yang udah terjadi.
+
+                Maaf yaa, maaf banget.
+
+                aku masih mencintaimu.
+            </p>
+
+            <p>
+                sampai sekarang walaupun aku tau hati km,
+                perasaan kamu bukan milik aku lagi..
+                perasaan itu nggak pernah benar-benar pergi,
+                bahkan setelah semua yang terjadi, setelah
+                kepergian kamu kemarin, setelah semua yang
+                udah berubah, rasa ini tetap ada, tetap utuh,
+                tetap dalam.
+
+                aku pikir waktu bakal bantu aku melupakan
+                kamu, aku pikir dengan kesibukan bisa bikin
+                aku berhenti mikirin kamu aku pikir semua
+                ini cuma fase yang nantinya akan hilang
+                dengan sendirinya, tapi nyatanya ngga,
+                kamu masih tinggal di sini, di hati aku,
+                di sudut yang paling nggak bisa aku sentuh,
+                dan sekeras apa pun aku berusaha untuk
+                melupakan, kamu selalu berhasil muncul lagi.
+
+                entah lewat mimpi, ataupun lewat kenangan
+                kecil, semuanya masih terekam jelas.
+            </p>
+
+            <p>
+                setelah kamu pergi, hidup aku berubah,
+                bukan cuma karena aku kehilangan seseorang,
+                tapi karena aku kehilangan bagian dari diriku
+                sendiri..
+
+                kamu bukan cuma seseorang yang pernah hadir,
+                kamu adalah seseorang yang pernah jadi bagian
+                dari segalanya, kamu pernah jadi alasan aku
+                bangun pagi dengan semangat, jadi alasan aku
+                tersenyum tanpa alasan, jadi alasan aku merasa
+                cukup, meskipun dunia lagi berat-beratnya.
+
+                dan sekarang, setelah kamu pergi, aku jadi
+                orang yang berbeda aku belajar pura-pura
+                bahagia, aku belajar berpura-pura kuat,
+                aku belajar menyembunyikan luka di balik tawa,
+                karena aku tau, ngga semua orang peduli,
+                dan nggak semua orang mengerti..
+            </p>
+
+            <p>
+                Kamu tau gasih hall yang bikin aku seneng apa?
+
+                se simpel kita bisa chatan lagi hehe walaupun
+                kondisinya udah ga kaya dulu, bisa chatan
+                sama kamu, bisa ketemu kamu hall yang bener
+                bener bikin aku happy seneng bahagia..
+            </p>
+
+            <p>
+                kamu tau gaa aku masih se excited itu
+                tentang kamuu.
+
+                sekarang kamu ulang tahun ajaa aku udaa
+                siapin kado walaupun sederhana sihh..
+
+                Semoga sukaa yaaa..
+            </p>
+
+            <p>
+                ga banyak yang bisa aku ucapkan dengan
+                kata-kata, terlalu banyakk soalnya hehe.
+
+                semua yang aku ucapkan itu bener2 yang
+                aku rasain, bener² ceritaa realita yg ada..
+
+                Maaff kalo aku haruss menyampaikan itu
+                ke kamu..
+
+                Karna aku gamau terus menerus mendem
+                semuanya.
+
+                I Miss you ioo, sorry..
+            </p>
+        </div>
+
+        <button onclick="goToSlide('songPage')">One More Thing →</button>
+    </section>
+
+    <!-- SLIDE 6: LAGU -->
+    <section id="songPage" class="slide">
+        <p class="subtitle">A SONG JUST FOR YOU</p>
+        <h2 class="song-heading">Dengerin deh lagu ini ♡</h2>
+
+        <p class="song-description">
+            Ada sesuatu yang mungkin nggak bisa aku jelasin
+            lewat kata-kata, jadi coba dengerin lagu ini ya ♡
+        </p>
+
+        <div class="vinyl-area">
+            <div class="vinyl-record">
+                <div class="vinyl-grooves"></div>
+                <div class="vinyl-label">
+                    <span>♡</span>
+                </div>
+            </div>
+            <div class="vinyl-shadow"></div>
+        </div>
+
+        <p class="song-title">Adu Rayu</p>
+        <p class="song-artist">Yovie Widianto, Tulus & Glenn Fredly</p>
+        <p class="song-hint">Putar lagunya dan dengarkan baik-baik ♡</p>
+
+        <button onclick="goToSlide('finalPage')">Continue →</button>
+    </section>
+
+    <!-- SLIDE 7: FINAL MESSAGE -->
+    <section id="finalPage" class="slide">
+        <p class="subtitle">UNTIL THE NEXT CHAPTER</p>
+        <h1>happy teruss ioo.</h1>
+
+        <p class="final-text">
+            Semoga hidup selalu memperlakukanmu dengan lembut.
+        </p>
+
+        <p class="final-signature">
+            From the girl who loves matcha ♡
+        </p>
+
+        <button onclick="goToSlide('lastEnvelope')">
+            Seal This Letter ♡
+        </button>
+    </section>
+
+    <!-- SLIDE 8: FINAL ENVELOPE -->
+    <section id="lastEnvelope" class="slide">
+        <p class="subtitle">A LETTER, SEALED WITH LOVE</p>
+
+        <div class="final-envelope" onclick="sealLetter(this)">
+            <div class="final-flap"></div>
+            <div class="wax-seal">♡</div>
+        </div>
+
+        <p class="click-text" id="seal-instruction">
+            Click the seal to open
+        </p>
+
+        <div class="reveal-message" id="reveal-message">
+            <p class="memory-quote">
+                Some stories end, but the memories stay.
+            </p>
+
+            <p class="final-message">
+                happy terus ya pokoknya!!!
+            </p>
+
+            <p class="final-signature">
+                akuu seneng kalo liat kamu happy,
+                liat kamu bahagia,
+                liat kamu ketawa..
+
+                semangatt ngejar PTN & cita cita
+                yang kamu impikan itu ya!!!
+            </p>
+
+            <!-- TOMBOL KEMBALI KE AWAL -->
+            <button
+                id="restart-button"
+                type="button"
+                onclick="backToBeginning()"
+            >
+                Back to Beginning ↺
+            </button>
+        </div>
+    </section>
+
+    <!-- AUDIO -->
+    <audio id="background-music" preload="none"></audio>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
